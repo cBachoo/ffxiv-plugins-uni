@@ -19,6 +19,7 @@ REPOS = [
     "https://puni.sh/api/repository/knightmore",
     "https://puni.sh/api/repository/vera",
     "https://puni.sh/api/repository/veyn",
+    "https://puni.sh/api/repository/wah",
     "https://raw.githubusercontent.com/Aether-Tools/DalamudPlugins/main/repo.json",
     "https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/refs/heads/main/repo.json",
     "https://raw.githubusercontent.com/Aireil/MyDalamudPlugins/master/pluginmaster.json",
